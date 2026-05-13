@@ -40,6 +40,9 @@ env/
 *.gif
 *.bmp
 screenshots/
+
+# GitHub README 截图（取消忽略）
+!docs/images/*.png
 downloads/
 *.csv
 *.xlsx
