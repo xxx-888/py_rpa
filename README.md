@@ -2,6 +2,18 @@
 
 > 一个功能完整的RPA（机器人流程自动化）工具，包含可视化流程编辑器和Python执行引擎
 
+## 📸 项目截图
+
+### 🎨 前端可视化流程编辑器
+拖拽式节点编排，支持浏览器自动化、AI智能体、文档处理等多种节点类型
+
+![前端截图](docs/images/frontend-screenshot.png)
+
+### ⚙️ 后端执行引擎
+基于 FastAPI + asyncio 的高性能执行引擎，自动发现节点模块，实时推送执行日志
+
+![后端截图](docs/images/backend-screenshot.png)
+
 ## ✨ 功能特性
 
 ### 🎨 可视化流程编辑器
