@@ -1,0 +1,149 @@
+/* App.css - 主应用样式 */
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* 工具栏样式 */
+.toolbar {
+  height: 56px;
+  flex-shrink: 0;
+}
+
+/* 主内容区域 */
+.main-content {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* 节点面板 */
+.node-panel {
+  width: 256px;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+/* 流程编辑器 */
+.flow-editor {
+  flex: 1;
+  position: relative;
+}
+
+/* 配置面板 */
+.config-panel {
+  width: 320px;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+/* 执行结果面板 */
+.result-panel {
+  height: 192px;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+/* 通知样式 */
+.notification {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  z-index: 50;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* 节点样式覆盖 */
+.react-flow__node {
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.react-flow__node:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.react-flow__node.selected {
+  box-shadow: 0 0 0 2px #3b82f6;
+}
+
+/* 边样式 */
+.react-flow__edge-path {
+  stroke-width: 2;
+  stroke: #6b7280;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #3b82f6;
+  stroke-width: 3;
+}
+
+/* 控制按钮 */
+.react-flow__controls button {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background-color 0.2s ease;
+}
+
+.react-flow__controls button:hover {
+  background-color: #f3f4f6;
+}
+
+/* 背景网格 */
+.react-flow__background {
+  opacity: 0.3;
+}
+
+/* 自定义滚动条 */
+.node-panel::-webkit-scrollbar,
+.config-panel::-webkit-scrollbar,
+.result-panel::-webkit-scrollbar {
+  width: 6px;
+}
+
+.node-panel::-webkit-scrollbar-track,
+.config-panel::-webkit-scrollbar-track,
+.result-panel::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.node-panel::-webkit-scrollbar-thumb,
+.config-panel::-webkit-scrollbar-thumb,
+.result-panel::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 3px;
+}
+
+.node-panel::-webkit-scrollbar-thumb:hover,
+.config-panel::-webkit-scrollbar-thumb:hover,
+.result-panel::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .node-panel {
+    width: 200px;
+  }
+  
+  .config-panel {
+    width: 280px;
+  }
+}

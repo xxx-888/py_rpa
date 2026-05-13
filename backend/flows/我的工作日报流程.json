@@ -1,0 +1,616 @@
+{
+  "nodes": [
+    {
+      "id": "control_start_kmypf4",
+      "type": "control_start",
+      "data": {
+        "label": "control_start",
+        "params": {
+          "description": "开始"
+        },
+        "output_var": "start_flag",
+        "on_error": "stop"
+      },
+      "position": {
+        "x": 75.0,
+        "y": -75.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_navigate_ZgWhIz",
+      "type": "browser_navigate",
+      "data": {
+        "label": "browser_navigate",
+        "params": {
+          "url": "https://oauth.yqlvr.com/oauth/login",
+          "wait_until": "networkidle",
+          "timeout": 50000
+        },
+        "output_var": "google_flag",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 30.0,
+        "y": 60.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_type_mV_Fko",
+      "type": "browser_type",
+      "data": {
+        "label": "browser_type",
+        "params": {
+          "url": "https://www.google.com/",
+          "wait_until": "networkidle",
+          "path": "C:\\Users\\adminisator\\WorkBuddy\\20260428172918\\rpa-complete\\",
+          "full_page": true,
+          "selector": "id=\"username\"",
+          "text": "qiaojianfeng",
+          "delay": 3
+        },
+        "output_var": "name_flag",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 60.0,
+        "y": 375.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_0onlLP",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 2000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 375.0,
+        "y": 330.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_end_z5LR5m",
+      "type": "control_end",
+      "data": {
+        "label": "control_end",
+        "params": {},
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 705.0,
+        "y": 1020.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_RpPpgb",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 5000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 75.0,
+        "y": 210.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_type_hLDwIW",
+      "type": "browser_type",
+      "data": {
+        "label": "browser_type",
+        "params": {
+          "selector": "id=\"pwd\"",
+          "delay": 2,
+          "text": "rjgc@2023!Yql@"
+        },
+        "output_var": "pwd_input",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 75.0,
+        "y": 525.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_log_Aa1UdZ",
+      "type": "control_log",
+      "data": {
+        "label": "control_log",
+        "params": {
+          "message": "{{code_result}}"
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 375.0,
+        "y": 150.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_screenshot_e3LX9-",
+      "type": "browser_screenshot",
+      "data": {
+        "label": "browser_screenshot",
+        "params": {
+          "path": "C:\\Users\\adminisator\\Desktop\\ai-bot",
+          "selector": "id=\"code-img\"",
+          "full_page": false
+        },
+        "output_var": "img_flag",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 345.0,
+        "y": -225.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_xgZaKt",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 5000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 75.0,
+        "y": 735.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_type_tDu9Yp",
+      "type": "browser_type",
+      "data": {
+        "label": "browser_type",
+        "params": {
+          "selector": "id=\"captcha\"",
+          "text": "{{code_result}}",
+          "delay": 1
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 375.0,
+        "y": 495.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_N-iDtC",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 3000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 390.0,
+        "y": 660.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_dUKdnH",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 6000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 705.0,
+        "y": -195.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_execute_js_vr5asL",
+      "type": "browser_execute_js",
+      "data": {
+        "label": "browser_execute_js",
+        "params": {
+          "code": "document.querySelector(\"#submit\").click();"
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 345.0,
+        "y": 840.0
+      },
+      "next": []
+    },
+    {
+      "id": "ai_universal_vision_z3FyLd",
+      "type": "ai_universal_vision",
+      "data": {
+        "label": "ai_universal_vision",
+        "params": {
+          "provider": "zhipu",
+          "model": "glm-5v-turbo",
+          "prompt": "帮我识别出里面的字符串内容只需要返回字符串即可",
+          "image_path": "{{img_flag.path}}",
+          "api_key": "d903d4430d0648bc89038d9d4691d787.eFDH4UnyI8aDNiNw",
+          "input_type": "image_path"
+        },
+        "output_var": "code_result",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 375.0,
+        "y": -45.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_execute_js_aXYeoX",
+      "type": "browser_execute_js",
+      "data": {
+        "label": "browser_execute_js",
+        "params": {
+          "code": "document.querySelector(\"#pane-3 > div > label > span.el-checkbox__label\").click();"
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 690.0,
+        "y": 495.0
+      },
+      "next": []
+    },
+    {
+      "id": "ai_universal_chat_XK34mZ",
+      "type": "ai_universal_chat",
+      "data": {
+        "label": "ai_universal_chat",
+        "params": {
+          "provider": "zhipu",
+          "model": "GLM-5V-Turbo",
+          "prompt": "帮我写一个软件开发的工作日报200字即可只需要返回第一人称的文本内容即可",
+          "api_key": "d903d4430d0648bc89038d9d4691d787.eFDH4UnyI8aDNiNw"
+        },
+        "output_var": "msg",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 705.0,
+        "y": 645.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_type_dukjbT",
+      "type": "browser_type",
+      "data": {
+        "label": "browser_type",
+        "params": {
+          "selector": "placeholder=\"请输入 工作内容\"",
+          "text": "{{msg}}",
+          "delay": 0
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 675.0,
+        "y": 855.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_BEUW2f",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 10000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 720.0,
+        "y": 315.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_execute_js_AEghBP",
+      "type": "browser_execute_js",
+      "data": {
+        "label": "browser_execute_js",
+        "params": {
+          "code": "document.querySelector(\"#app > div > div > div.apps > div > div > div:nth-child(2) > div.swiper-slide-btn\").click();"
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 675.0,
+        "y": -15.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_2JvScn",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 15000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 1125.0,
+        "y": 765.0
+      },
+      "next": []
+    },
+    {
+      "id": "control_wait_FQDqSE",
+      "type": "control_wait",
+      "data": {
+        "label": "control_wait",
+        "params": {
+          "delay": 16000
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 1095.0,
+        "y": 0.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_execute_js_-iuKei",
+      "type": "browser_execute_js",
+      "data": {
+        "label": "browser_execute_js",
+        "params": {
+          "code": "document.querySelector(\"#avue-view > div > div:nth-child(1) > div:nth-child(1) > div > div.el-row > div:nth-child(1) > div\").click();"
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": false
+      },
+      "position": {
+        "x": 1050.0,
+        "y": 180.0
+      },
+      "next": []
+    },
+    {
+      "id": "browser_click_tJvCnd",
+      "type": "browser_click",
+      "data": {
+        "label": "browser_click",
+        "params": {
+          "selector": "//*[@id=\"avue-view\"]/div/div[1]/div[1]/div/div[2]/div[1]/div",
+          "button": "middle"
+        },
+        "output_var": "",
+        "on_error": "stop",
+        "print_result": true
+      },
+      "position": {
+        "x": 1725.0,
+        "y": 165.0
+      },
+      "next": []
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-GVBD2BEENawABael_rubB",
+      "source": "control_start_kmypf4",
+      "target": "browser_navigate_ZgWhIz",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-Em5hbnJfCP-FzrVJO1ILr",
+      "source": "browser_navigate_ZgWhIz",
+      "target": "control_wait_RpPpgb",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-gW4VjU2KSHRUz4wRiq87a",
+      "source": "control_wait_RpPpgb",
+      "target": "browser_type_mV_Fko",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-qUTzFj0kpJCEis6iR-Aaj",
+      "source": "browser_type_mV_Fko",
+      "target": "browser_type_hLDwIW",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-MWc_8MxvXuWLf_ZBqDrjD",
+      "source": "browser_type_hLDwIW",
+      "target": "control_wait_xgZaKt",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-91HB-ME6mwnFL7v1T2urH",
+      "source": "control_wait_xgZaKt",
+      "target": "browser_screenshot_e3LX9-",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-GXaIgvSlg4PUf0-O1vCIQ",
+      "source": "control_log_Aa1UdZ",
+      "target": "control_wait_0onlLP",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-vMsu9GgobzXdujSpYL_8Y",
+      "source": "control_wait_0onlLP",
+      "target": "browser_type_tDu9Yp",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-lnw_yzSwT9i95AQgizFYg",
+      "source": "browser_type_tDu9Yp",
+      "target": "control_wait_N-iDtC",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-8Ju65jU8y3wnEMlbtv3-K",
+      "source": "control_wait_N-iDtC",
+      "target": "browser_execute_js_vr5asL",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-cmxDsYU81RWZJgfLNAvLn",
+      "source": "browser_execute_js_vr5asL",
+      "target": "control_wait_dUKdnH",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-c1CbXffthf18DL_QMDVWO",
+      "source": "browser_screenshot_e3LX9-",
+      "target": "ai_universal_vision_z3FyLd",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-bdXxlNwZDCBd85_Wpfqoo",
+      "source": "ai_universal_vision_z3FyLd",
+      "target": "control_log_Aa1UdZ",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-Wh0AMh_ZGiGxCbKSvSa88",
+      "source": "browser_execute_js_aXYeoX",
+      "target": "ai_universal_chat_XK34mZ",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-Gfp86wW8knVTJbNuZujCK",
+      "source": "control_wait_dUKdnH",
+      "target": "browser_execute_js_AEghBP",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-Qq74XmPdeekjw3H3ORdpT",
+      "source": "ai_universal_chat_XK34mZ",
+      "target": "control_wait_2JvScn",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-XXCCnmLCPTEfRjjaTwbWC",
+      "source": "control_wait_2JvScn",
+      "target": "browser_type_dukjbT",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-C7mErAcVPYLHzoBBSjVor",
+      "source": "browser_execute_js_AEghBP",
+      "target": "control_wait_FQDqSE",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-yB15mlGTIfVDu8IhbrnLO",
+      "source": "control_wait_FQDqSE",
+      "target": "browser_execute_js_-iuKei",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-B-VwvWIYHpsEMzHmOhgbM",
+      "source": "browser_execute_js_-iuKei",
+      "target": "control_wait_BEUW2f",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-8pt4AoON8cVVPtz5seVNg",
+      "source": "control_wait_BEUW2f",
+      "target": "browser_execute_js_aXYeoX",
+      "sourceHandle": null,
+      "targetHandle": null
+    },
+    {
+      "id": "edge-3dN846nZnQAaEONZ9IBhU",
+      "source": "browser_type_dukjbT",
+      "target": "control_end_z5LR5m",
+      "sourceHandle": null,
+      "targetHandle": null
+    }
+  ],
+  "name": "我的工作日报流程",
+  "description": ""
+}
